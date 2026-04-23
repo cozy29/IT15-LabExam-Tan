@@ -1,0 +1,19 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userprefs
+
+## Runtime
+*.log
+*.pid
+
+## App secrets (never commit these)
+appsettings.Production.json
+secrets.json
+
+## OS
+.DS_Store
+Thumbs.db
